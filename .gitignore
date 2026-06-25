@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Generated subtitles & media
+*.srt
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.m3u
+*.m3u8
+
+# Whisper model cache
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
